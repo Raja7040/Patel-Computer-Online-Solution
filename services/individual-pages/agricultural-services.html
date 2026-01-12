@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agriculture Services - Patel Computer Solution</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="../service-style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <a href="../../index.html" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 10px;">
+                    <i class="fas fa-laptop-code logo-icon"></i>
+                    <div class="logo-text">
+                        <h1>Patel Computer Solution</h1>
+                        <p>All Online Solutions in One Place</p>
+                    </div>
+                </a>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul id="navMenu">
+                    <li><a href="../../index.html">Home</a></li>
+                    <li><a href="../index.html">All Services</a></li>
+                    <li><a href="../index.html#csc">CSC Services</a></li>
+                    <li><a href="../../index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <button class="dark-mode-toggle" id="darkModeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Service Header -->
+    <section class="service-page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../../index.html">Home</a> &gt;
+                <a href="../index.html">Services</a> &gt;
+                <a href="../index.html#csc">CSC Services</a> &gt;
+                <span>Agriculture Services</span>
+            </div>
+            <h1>Agriculture & Farmer Services</h1>
+            <p>Complete agricultural services including farmer registration, subsidies, crop information, and market prices</p>
+        </div>
+    </section>
+
+    <!-- Service Content -->
+    <section class="service-page-content">
+        <div class="container">
+            <div class="service-details-container">
+                <!-- Service Information -->
+                <div class="service-info">
+                    <h2><i class="fas fa-tractor"></i> Agriculture Services</h2>
+                    <p>We provide comprehensive agricultural services to help farmers with government schemes, subsidies, crop information, and market linkages. Our services bridge the gap between farmers and government agricultural departments.</p>
+                    
+                    <div class="features-list">
+                        <h3>Our Agriculture Services:</h3>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Farmer Registration & KCC (Kisan Credit Card)</li>
+                            <li><i class="fas fa-check-circle"></i> PM-KISAN Scheme Registration & Updates</li>
+                            <li><i class="fas fa-check-circle"></i> Soil Health Card Application</li>
+                            <li><i class="fas fa-check-circle"></i> Crop Insurance (PMFBY) Registration</li>
+                            <li><i class="fas fa-check-circle"></i> Subsidy Scheme Applications</li>
+                            <li><i class="fas fa-check-circle"></i> Crop Loan Applications</li>
+                            <li><i class="fas fa-check-circle"></i> Market Price Information</li>
+                            <li><i class="fas fa-check-circle"></i> Weather & Crop Advisory</li>
+                            <li><i class="fas fa-check-circle"></i> Agriculture Equipment Rental Info</li>
+                            <li><i class="fas fa-check-circle"></i> Organic Farming Certification</li>
+                        </ul>
+                    </div>
+
+                    <!-- Government Schemes -->
+                    <div class="govt-schemes">
+                        <h3>Major Government Schemes</h3>
+                        <div class="schemes-grid">
+                            <div class="scheme-card">
+                                <h4>PM-KISAN</h4>
+                                <p>₹6,000 annual income support</p>
+                                <span class="status">Active</span>
+                            </div>
+                            <div class="scheme-card">
+                                <h4>PMFBY</h4>
+                                <p>Crop insurance at low premium</p>
+                                <span class="status">Active</span>
+                            </div>
+                            <div class="scheme-card">
+                                <h4>KCC</h4>
+                                <p>Credit card for farmers</p>
+                                <span class="status">Active</span>
+                            </div>
+                            <div class="scheme-card">
+                                <h4>Soil Health Card</h4>
+                                <p>Soil testing & recommendations</p>
+                                <span class="status">Active</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Price Table -->
+                    <div class="price-table-container">
+                        <h3>Service Charges</h3>
+                        <table class="price-table">
+                            <thead>
+                                <tr>
+                                    <th>Service</th>
+                                    <th>Government Fee</th>
+                                    <th>Our Service Charge</th>
+                                    <th>Processing Time</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>PM-KISAN Registration</td>
+                                    <td>Free</td>
+                                    <td>₹100</td>
+                                    <td>2-3 days</td>
+                                </tr>
+                                <tr>
+                                    <td>Kisan Credit Card</td>
+                                    <td>As per bank</td>
+                                    <td>₹200</td>
+                                    <td>7-15 days</td>
+                                </tr>
+                                <tr>
+                                    <td>Crop Insurance (PMFBY)</td>
+                                    <td>Premium based</td>
+                                    <td>₹150</td>
+                                    <td>3-5 days</td>
+                                </tr>
+                                <tr>
+                                    <td>Soil Health Card</td>
+                                    <td>Free</td>
+                                    <td>₹50</td>
+                                    <td>15-30 days</td>
+                                </tr>
+                                <tr>
+                                    <td>Subsidy Applications</td>
+                                    <td>Free</td>
+                                    <td>₹100-₹500</td>
+                                    <td>10-20 days</td>
+                                </tr>
+                                <tr>
+                                    <td>Farmer Registration</td>
+                                    <td>Free</td>
+                                    <td>₹50</td>
+                                    <td>1-2 days</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p class="note"><small>*Government fees are as applicable. Our service charges are for assistance and documentation.</small></p>
+                    </div>
+
+                    <!-- Kisan Credit Card -->
+                    <div class="kcc-info">
+                        <h3><i class="fas fa-credit-card"></i> Kisan Credit Card (KCC)</h3>
+                        <div class="kcc-benefits">
+                            <div class="benefit">
+                                <i class="fas fa-rupee-sign"></i>
+                                <h4>Loan Amount</h4>
+                                <p>Up to ₹3 lakhs for crops</p>
+                            </div>
+                            <div class="benefit">
+                                <i class="fas fa-percentage"></i>
+                                <h4>Interest Rate</h4>
+                                <p>4% to 7% (subsidized)</p>
+                            </div>
+                            <div class="benefit">
+                                <i class="fas fa-calendar-alt"></i>
+                                <h4>Repayment</h4>
+                                <p>Up to 12 months flexible</p>
+                            </div>
+                            <div class="benefit">
+                                <i class="fas fa-shield-alt"></i>
+                                <h4>Insurance</h4>
+                                <p>Covered under PMFBY</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Process Steps -->
+                    <div class="process-steps">
+                        <h3>How to Apply for Agriculture Services</h3>
+                        <div class="step">
+                            <h4>Step 1: Document Collection</h4>
+                            <p>Bring required documents: Aadhaar, land documents, bank details, passport photos.</p>
+                        </div>
+                        <div class="step">
+                            <h4>Step 2: Form Filling</h4>
+                            <p>We help fill application forms correctly with all required information.</p>
+                        </div>
+                        <div class="step">
+                            <h4>Step 3: Application Submission</h4>
+                            <p>Submit applications to concerned departments/agencies.</p>
+                        </div>
+                        <div class="step">
+                            <h4>Step 4: Follow-up</h4>
+                            <p>We follow up with departments for application status.</p>
+                        </div>
+                        <div class="step">
+                            <h4>Step 5: Benefit Disbursement</h4>
+                            <p>Receive benefits directly in your bank account.</p>
+                        </div>
+                    </div>
+
+                    <!-- Documents Required -->
+                    <div class="requirements-box">
+                        <h4><i class="fas fa-clipboard-list"></i> Required Documents:</h4>
+                        <ul>
+                            <li><strong>Identity Proof:</strong> Aadhaar Card</li>
+                            <li><strong>Address Proof:</strong> Voter ID, Ration Card</li>
+                            <li><strong>Land Documents:</strong> Khasra/Khatuni, Land papers</li>
+                            <li><strong>Bank Details:</strong> Bank passbook/cancelled cheque</li>
+                            <li><strong>Photos:</strong> Passport size photographs (2)</li>
+                            <li><strong>Crop Details:</strong> Information about crops grown</li>
+                            <li><strong>For KCC:</strong> Income certificate, cultivation details</li>
+                        </ul>
+                    </div>
+
+                    <!-- Market Information -->
+                    <div class="market-info">
+                        <h3><i class="fas fa-chart-line"></i> Market Price Information</h3>
+                        <p>We provide latest market prices for major crops in Bihar:</p>
+                        <div class="price-list">
+                            <div class="crop-price">
+                                <span>Wheat</span>
+                                <span>₹2,100 - ₹2,300 / quintal</span>
+                            </div>
+                            <div class="crop-price">
+                                <span>Paddy</span>
+                                <span>₹1,800 - ₹2,000 / quintal</span>
+                            </div>
+                            <div class="crop-price">
+                                <span>Maize</span>
+                                <span>₹1,700 - ₹1,900 / quintal</span>
+                            </div>
+                            <div class="crop-price">
+                                <span>Potato</span>
+                                <span>₹800 - ₹1,200 / quintal</span>
+                            </div>
+                            <div class="crop-price">
+                                <span>Onion</span>
+                                <span>₹1,500 - ₹2,000 / quintal</span>
+                            </div>
+                        </div>
+                        <p class="small">*Prices are approximate and vary daily. Contact us for latest prices.</p>
+                    </div>
+
+                    <!-- FAQ -->
+                    <div class="service-faq">
+                        <h3>Agriculture Services FAQ</h3>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                Who is eligible for PM-KISAN scheme?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>All small and marginal farmer families who own cultivable land. Families with institutional land holders, former and present constitutional post holders, professionals are not eligible.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                What is the benefit amount under PM-KISAN?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>₹6,000 per year payable in three equal installments of ₹2,000 every four months. The amount is transferred directly to the farmer's bank account.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                How to check KCC loan status?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>We can check status for you. You can also visit your bank branch or check online through bank's internet banking portal with your application number.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Booking Widget -->
+                <div class="service-sidebar">
+                    <div class="booking-widget">
+                        <h3>Apply for Agriculture Services</h3>
+                        <div class="price-card">
+                            <p>Starting from</p>
+                            <div class="amount">₹50</div>
+                            <p class="note">*Farmer registration</p>
+                        </div>
+                        
+                        <form class="booking-form" id="agricultureBookingForm">
+                            <input type="text" placeholder="Farmer Name" required>
+                            <input type="tel" placeholder="Mobile Number" required>
+                            
+                            <select required>
+                                <option value="">Select Service</option>
+                                <option value="pmkisan">PM-KISAN Registration</option>
+                                <option value="kcc">Kisan Credit Card</option>
+                                <option value="insurance">Crop Insurance</option>
+                                <option value="soilcard">Soil Health Card</option>
+                                <option value="subsidy">Subsidy Application</option>
+                                <option value="registration">Farmer Registration</option>
+                            </select>
+                            
+                            <input type="text" placeholder="Village Name" required>
+                            <input type="text" placeholder="Land Area (in acres)">
+                            <textarea placeholder="Crops Grown" rows="3"></textarea>
+                            
+                            <button type="submit">
+                                <i class="fas fa-seedling"></i> Apply Now
+                            </button>
+                        </form>
+                        
+                        <div class="contact-options">
+                            <a href="https://wa.me/919708455512?text=Hi!%20I%20need%20agriculture%20services" class="whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> WhatsApp Inquiry
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="service-faq">
+                        <h3>Quick Information</h3>
+                        <p><i class="fas fa-phone"></i> <strong>Krishi Call Center:</strong> 1551 / 1800-180-1551</p>
+                        <p><i class="fas fa-mobile-alt"></i> <strong>Kisan App:</strong> Download mKisan App</p>
+                        <p><i class="fas fa-calendar"></i> <strong>PM-KISAN Installments:</strong> Apr, Aug, Dec</p>
+                        <p><i class="fas fa-exclamation-triangle"></i> <strong>Crop Insurance Deadline:</strong> 31st July</p>
+                    </div>
+                    
+                    <!-- Weather Widget -->
+                    <div class="weather-widget">
+                        <h3>Today's Weather</h3>
+                        <div class="weather-info">
+                            <i class="fas fa-sun"></i>
+                            <div class="weather-details">
+                                <h4>Hajipur, Bihar</h4>
+                                <p>Partly Cloudy | 28°C</p>
+                                <p>Humidity: 65% | Wind: 8 km/h</p>
+                            </div>
+                        </div>
+                        <p class="small">Weather advisory: Good for sowing Rabi crops</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Government Portals -->
+    <section class="govt-portals">
+        <div class="container">
+            <h2>Important Government Portals</h2>
+            <div class="portals-grid">
+                <a href="https://pmkisan.gov.in" class="portal-card" target="_blank">
+                    <i class="fas fa-user-tie"></i>
+                    <span>PM-KISAN Portal</span>
+                </a>
+                <a href="https://pmfby.gov.in" class="portal-card" target="_blank">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>PMFBY Portal</span>
+                </a>
+                <a href="https://soilhealth.dac.gov.in" class="portal-card" target="_blank">
+                    <i class="fas fa-vial"></i>
+                    <span>Soil Health Card</span>
+                </a>
+                <a href="https://mkisan.gov.in" class="portal-card" target="_blank">
+                    <i class="fas fa-mobile-alt"></i>
+                    <span>mKisan Portal</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-column">
+                    <h3>Patel Computer Online Solution</h3>
+                    <p>Your trusted partner for all agriculture and farmer services.</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1AJYogaELo/"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://t.me/PatelComputer2022"><i class="fab fa-telegram"></i></a>
+                        <a href="https://www.instagram.com/mr.raja_babu17?igsh=MW95djVvMzBmazJheQ=="><i class="fab fa-instagram"></i></a>
+                        <a href="https://chat.whatsapp.com/B8W2gOZtHVsKuQmzBd7S96"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Agriculture Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="agriculture-services.html">PM-KISAN Registration</a></li>
+                        <li><a href="agriculture-services.html">Kisan Credit Card</a></li>
+                        <li><a href="agriculture-services.html">Crop Insurance</a></li>
+                        <li><a href="agriculture-services.html">Soil Health Card</a></li>
+                        <li><a href="agriculture-services.html">Subsidy Schemes</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../../index.html">Home</a></li>
+                        <li><a href="../index.html">All Services</a></li>
+                        <li><a href="govt-forms.html">Government Forms</a></li>
+                        <li><a href="banking-services.html">Banking Services</a></li>
+                        <li><a href="../../index.html#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Hajipur, Vaishali Bihar 844118</p>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-phone"></i>
+                        <p>+91 8252435158<br>+91 9708455512</p>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-envelope"></i>
+                        <p>patelcomputer2022@zohomail.in</p>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-clock"></i>
+                        <p>Mon-Sat: 8:00 AM - 9:00 PM<br>Sun: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2022 Patel Computer Solution. All Rights Reserved. | Authorized Agriculture Service Center</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../script.js"></script>
+    <script src="../js/service-scripts.js"></script>
+    <script>
+        // Agriculture form submission
+        document.getElementById('agricultureBookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = this.querySelector('input[type="text"]').value;
+            const service = this.querySelector('select').value;
+            const village = this.querySelectorAll('input[type="text"]')[2].value;
+            
+            const services = {
+                'pmkisan': 'PM-KISAN Registration',
+                'kcc': 'Kisan Credit Card',
+                'insurance': 'Crop Insurance',
+                'soilcard': 'Soil Health Card',
+                'subsidy': 'Subsidy Application',
+                'registration': 'Farmer Registration'
+            };
+            
+            const serviceName = services[service] || 'Agriculture Service';
+            const applicationId = 'AGRI' + Date.now().toString().slice(-6);
+            
+            alert(`✅ Agriculture Service Application Submitted!\n\nFarmer: ${name}\nService: ${serviceName}\nVillage: ${village}\nApplication ID: ${applicationId}\n\nPlease visit our center with required documents. We'll process your application immediately.`);
+            
+            this.reset();
+        });
+        
+        // Add agriculture-specific styles
+        const agriStyles = document.createElement('style');
+        agriStyles.textContent = `
+            .schemes-grid, .kcc-benefits {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+                margin: 20px 0;
+            }
+            
+            .scheme-card, .benefit {
+                background: #f0fff4;
+                padding: 15px;
+                border-radius: 8px;
+                text-align: center;
+                border: 1px solid #bbf7d0;
+            }
+            
+            body.dark-mode .scheme-card,
+            body.dark-mode .benefit {
+                background: #064e3b;
+                border-color: #047857;
+            }
+            
+            .scheme-card h4, .benefit h4 {
+                color: var(--success-color);
+                margin-bottom: 5px;
+            }
+            
+            .scheme-card .status {
+                display: inline-block;
+                background: var(--success-color);
+                color: white;
+                padding: 3px 10px;
+                border-radius: 20px;
+                font-size: 0.8rem;
+                margin-top: 10px;
+            }
+            
+            .benefit i {
+                font-size: 1.5rem;
+                color: var(--success-color);
+                margin-bottom: 10px;
+            }
+            
+            .price-list {
+                margin: 20px 0;
+                background: white;
+                border-radius: 10px;
+                overflow: hidden;
+                box-shadow: var(--shadow);
+            }
+            
+            body.dark-mode .price-list {
+                background: #334155;
+            }
+            
+            .crop-price {
+                display: flex;
+                justify-content: space-between;
+                padding: 12px 20px;
+                border-bottom: 1px solid #e2e8f0;
+            }
+            
+            body.dark-mode .crop-price {
+                border-bottom-color: #475569;
+            }
+            
+            .crop-price:last-child {
+                border-bottom: none;
+            }
+            
+            .crop-price span:first-child {
+                font-weight: 600;
+            }
+            
+            .crop-price span:last-child {
+                color: var(--success-color);
+                font-weight: 600;
+            }
+            
+            .govt-portals {
+                padding: 40px 0;
+                background: #f8fafc;
+            }
+            
+            .govt-portals h2 {
+                text-align: center;
+                margin-bottom: 30px;
+                color: var(--dark-color);
+            }
+            
+            .portals-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                gap: 20px;
+            }
+            
+            .portal-card {
+                background: white;
+                padding: 25px;
+                border-radius: 10px;
+                text-decoration: none;
+                color: var(--dark-color);
+                text-align: center;
+                box-shadow: var(--shadow);
+                transition: var(--transition);
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+            
+            .portal-card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+                color: var(--primary-color);
+            }
+            
+            .portal-card i {
+                font-size: 2.5rem;
+                color: var(--success-color);
+            }
+            
+            .portal-card span {
+                font-weight: 600;
+                font-size: 1.1rem;
+            }
+            
+            .weather-widget {
+                margin-top: 30px;
+                padding: 20px;
+                background: #e3f2fd;
+                border-radius: 10px;
+                border: 1px solid #bbdefb;
+            }
+            
+            .weather-info {
+                display: flex;
+                align-items: center;
+                gap: 15px;
+                margin: 15px 0;
+            }
+            
+            .weather-info i {
+                font-size: 3rem;
+                color: #ffb300;
+            }
+            
+            .weather-details h4 {
+                margin-bottom: 5px;
+                color: var(--primary-color);
+            }
+            
+            @media (max-width: 768px) {
+                .schemes-grid,
+                .kcc-benefits {
+                    grid-template-columns: 1fr;
+                }
+                
+                .portals-grid {
+                    grid-template-columns: repeat(2, 1fr);
+                }
+            }
+            
+            @media (max-width: 576px) {
+                .portals-grid {
+                    grid-template-columns: 1fr;
+                }
+            }
+        `;
+        document.head.appendChild(agriStyles);
+    </script>
+</body>
+</html>

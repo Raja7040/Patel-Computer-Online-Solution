@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courier Services - Patel Computer Solution</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="../service-style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <a href="../../index.html" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 10px;">
+                    <i class="fas fa-laptop-code logo-icon"></i>
+                    <div class="logo-text">
+                        <h1>Patel Computer Solution</h1>
+                        <p>All Online Solutions in One Place</p>
+                    </div>
+                </a>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul id="navMenu">
+                    <li><a href="../../index.html">Home</a></li>
+                    <li><a href="../index.html">All Services</a></li>
+                    <li><a href="../index.html#online">Online Services</a></li>
+                    <li><a href="../../index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <button class="dark-mode-toggle" id="darkModeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Service Header -->
+    <section class="service-page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../../index.html">Home</a> &gt;
+                <a href="../index.html">Services</a> &gt;
+                <a href="../index.html#online">Online Services</a> &gt;
+                <span>Courier Services</span>
+            </div>
+            <h1>Courier & Postal Services</h1>
+            <p>Domestic & international courier services, parcel booking, and tracking</p>
+        </div>
+    </section>
+
+    <!-- Service Content -->
+    <section class="service-page-content">
+        <div class="container">
+            <div class="service-details-container">
+                <!-- Service Information -->
+                <div class="service-info">
+                    <h2><i class="fas fa-shipping-fast"></i> Courier & Postal Services</h2>
+                    <p>We provide comprehensive courier and postal services through partnerships with major courier companies and India Post. From documents to packages, we handle all your shipping needs.</p>
+                    
+                    <div class="features-list">
+                        <h3>Our Courier Services:</h3>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Domestic Courier Services</li>
+                            <li><i class="fas fa-check-circle"></i> International Courier</li>
+                            <li><i class="fas fa-check-circle"></i> Document Courier</li>
+                            <li><i class="fas fa-check-circle"></i> Parcel/Package Shipping</li>
+                            <li><i class="fas fa-check-circle"></i> Cash on Delivery (COD)</li>
+                            <li><i class="fas fa-check-circle"></i> Pickup from Your Location</li>
+                            <li><i class="fas fa-check-circle"></i> Package Tracking</li>
+                            <li><i class="fas fa-check-circle"></i> Insurance Services</li>
+                            <li><i class="fas fa-check-circle"></i> Speed Post Services</li>
+                            <li><i class="fas fa-check-circle"></i> Registered Post</li>
+                        </ul>
+                    </div>
+
+                    <!-- Courier Partners -->
+                    <div class="courier-partners">
+                        <h3>Our Courier Partners</h3>
+                        <div class="partners-grid">
+                            <div class="partner-card">
+                                <h4>India Post</h4>
+                                <p>Speed Post, Registered Post, Parcel</p>
+                            </div>
+                            <div class="partner-card">
+                                <h4>DTDC</h4>
+                                <p>Domestic & International</p>
+                            </div>
+                            <div class="partner-card">
+                                <h4>Blue Dart</h4>
+                                <p>Premium courier services</p>
+                            </div>
+                            <div class="partner-card">
+                                <h4>Delhivery</h4>
+                                <p>E-commerce shipping</p>
+                            </div>
+                            <div class="partner-card">
+                                <h4>FedEx</h4>
+                                <p>International shipping</p>
+                            </div>
+                            <div class="partner-card">
+                                <h4>Professional</h4>
+                                <p>Local courier services</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Price Calculator -->
+                    <div class="price-calculator">
+                        <h3>Courier Cost Calculator</h3>
+                        <div class="calculator-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>From:</label>
+                                    <input type="text" id="fromCity" placeholder="City" value="Hajipur">
+                                </div>
+                                <div class="form-group">
+                                    <label>To:</label>
+                                    <input type="text" id="toCity" placeholder="Destination City">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Weight (kg):</label>
+                                    <input type="number" id="weight" min="0.1" step="0.1" value="0.5">
+                                </div>
+                                <div class="form-group">
+                                    <label>Service Type:</label>
+                                    <select id="serviceType">
+                                        <option value="standard">Standard (5-7 days)</option>
+                                        <option value="express">Express (2-3 days)</option>
+                                        <option value="speed">Speed Post (1-2 days)</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="calculation-result">
+                                <h4>Estimated Cost: <span id="courierCost">₹80 - ₹120</span></h4>
+                                <p class="small">*Actual cost may vary based on exact location</p>
+                                <button class="cta-button" onclick="bookCourier()">
+                                    <i class="fas fa-box"></i> Book Courier Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Price Table -->
+                    <div class="price-table-container">
+                        <h3>Approximate Courier Charges</h3>
+                        <table class="price-table">
+                            <thead>
+                                <tr>
+                                    <th>Weight</th>
+                                    <th>Local (Within Bihar)</th>
+                                    <th>Domestic (Other States)</th>
+                                    <th>Delivery Time</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Up to 500g</td>
+                                    <td>₹40 - ₹60</td>
+                                    <td>₹80 - ₹120</td>
+                                    <td>2-5 days</td>
+                                </tr>
+                                <tr>
+                                    <td>500g - 1kg</td>
+                                    <td>₹60 - ₹80</td>
+                                    <td>₹120 - ₹180</td>
+                                    <td>3-6 days</td>
+                                </tr>
+                                <tr>
+                                    <td>1kg - 2kg</td>
+                                    <td>₹80 - ₹120</td>
+                                    <td>₹180 - ₹250</td>
+                                    <td>3-7 days</td>
+                                </tr>
+                                <tr>
+                                    <td>2kg - 5kg</td>
+                                    <td>₹120 - ₹200</td>
+                                    <td>₹250 - ₹400</td>
+                                    <td>4-8 days</td>
+                                </tr>
+                                <tr>
+                                    <td>5kg - 10kg</td>
+                                    <td>₹200 - ₹350</td>
+                                    <td>₹400 - ₹700</td>
+                                    <td>5-10 days</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p class="note"><small>*Additional charges for COD: ₹30. Insurance: 1% of declared value.</small></p>
+                    </div>
+
+                    <!-- International Shipping -->
+                    <div class="international-shipping">
+                        <h3>International Shipping</h3>
+                        <div class="international-grid">
+                            <div class="country-card">
+                                <h4>USA/Canada</h4>
+                                <p>Starting from ₹1,500 (500g)</p>
+                                <small>7-15 days</small>
+                            </div>
+                            <div class="country-card">
+                                <h4>UK/Europe</h4>
+                                <p>Starting from ₹1,200 (500g)</p>
+                                <small>7-12 days</small>
+                            </div>
+                            <div class="country-card">
+                                <h4>Middle East</h4>
+                                <p>Starting from ₹800 (500g)</p>
+                                <small>5-10 days</small>
+                            </div>
+                            <div class="country-card">
+                                <h4>Australia/NZ</h4>
+                                <p>Starting from ₹1,800 (500g)</p>
+                                <small>8-15 days</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Process Steps -->
+                    <div class="process-steps">
+                        <h3>How to Send a Parcel</h3>
+                        <div class="step">
+                            <h4>Step 1: Pack Your Item</h4>
+                            <p>Pack your item securely in a box or envelope. We also provide packing materials.</p>
+                        </div>
+                        <div class="step">
+                            <h4>Step 2: Fill Courier Form</h4>
+                            <p>Fill sender and receiver details, declare contents and value.</p>
+                        </div>
+                        <div class="step">
+                            <h4>Step 3: Choose Service</h4>
+                            <p>Select service type (standard/express), insurance, COD if needed.</p>
+                        </div>
+                        <div class="step">
+                            <h4>Step 4: Make Payment</h4>
+                            <p>Pay courier charges and receive receipt with tracking number.</p>
+                        </div>
+                        <div class="step">
+                            <h4>Step 5: Track & Deliver</h4>
+                            <p>Track your parcel online and receive delivery confirmation.</p>
+                        </div>
+                    </div>
+
+                    <!-- Documents Required -->
+                    <div class="requirements-box">
+                        <h4><i class="fas fa-clipboard-list"></i> Required for Courier:</h4>
+                        <ul>
+                            <li><strong>Sender Details:</strong> Name, address, phone number</li>
+                            <li><strong>Receiver Details:</strong> Complete address with pin code</li>
+                            <li><strong>ID Proof:</strong> Aadhaar, PAN, or any government ID</li>
+                            <li><strong>Package Contents:</strong> Description of items being sent</li>
+                            <li><strong>For International:</strong> Customs declaration form</li>
+                        </ul>
+                    </div>
+
+                    <!-- FAQ -->
+                    <div class="service-faq">
+                        <h3>Courier Services FAQ</h3>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                What items are prohibited?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Cash, jewelry, explosives, flammable items, liquids, perishables, illegal items. Contact us for specific item queries.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                Do you provide pickup service?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Yes! We provide free pickup within Hajipur area for parcels above 1kg or value above ₹500. Otherwise ₹30 pickup charge.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                How can I track my parcel?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>We provide tracking number. You can track on courier company website or we can check and update you.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Booking Widget -->
+                <div class="service-sidebar">
+                    <div class="booking-widget">
+                        <h3>Book Courier Now</h3>
+                        <div class="price-card">
+                            <p>Starting from</p>
+                            <div class="amount">₹40</div>
+                            <p class="note">*Local, up to 500g</p>
+                        </div>
+                        
+                        <form class="booking-form" id="courierBookingForm">
+                            <input type="text" placeholder="Sender Name" required>
+                            <input type="tel" placeholder="Sender Phone" required>
+                            <input type="text" placeholder="Receiver Name" required>
+                            <input type="tel" placeholder="Receiver Phone" required>
+                            
+                            <textarea placeholder="Receiver Address" rows="3" required></textarea>
+                            <input type="text" placeholder="Parcel Contents" required>
+                            
+                            <select required>
+                                <option value="">Service Type</option>
+                                <option value="standard">Standard</option>
+                                <option value="express">Express</option>
+                                <option value="speed">Speed Post</option>
+                                <option value="international">International</option>
+                            </select>
+                            
+                            <input type="number" placeholder="Weight (kg)" step="0.1" min="0.1" required>
+                            <input type="number" placeholder="Declared Value (₹)" min="0">
+                            
+                            <button type="submit">
+                                <i class="fas fa-paper-plane"></i> Get Quote & Book
+                            </button>
+                        </form>
+                        
+                        <div class="contact-options">
+                            <a href="https://wa.me/919708455512?text=Hi!%20I%20want%20to%20send%20a%20courier" class="whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> WhatsApp for Pickup
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="service-faq">
+                        <h3>Packing Tips</h3>
+                        <p><i class="fas fa-box"></i> <strong>Secure:</strong> Use strong boxes/bubble wrap</p>
+                        <p><i class="fas fa-tape"></i> <strong>Seal:</strong> Seal all openings with tape</p>
+                        <p><i class="fas fa-address-card"></i> <strong>Label:</strong> Write address clearly inside & outside</p>
+                        <p><i class="fas fa-cube"></i> <strong>Size:</strong> Keep package as small as possible</p>
+                    </div>
+                    
+                    <!-- Track Parcel -->
+                    <div class="track-parcel">
+                        <h3>Track Your Parcel</h3>
+                        <form class="track-form">
+                            <input type="text" placeholder="Enter Tracking Number" required>
+                            <button type="button" onclick="trackParcel()">
+                                <i class="fas fa-search"></i> Track Now
+                            </button>
+                        </form>
+                        <p class="small">Enter tracking number provided in your receipt</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-column">
+                    <h3>Patel Computer Online Solution</h3>
+                    <p>Reliable courier and postal services with tracking and insurance.</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1AJYogaELo/"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://t.me/PatelComputer2022"><i class="fab fa-telegram"></i></a>
+                        <a href="https://www.instagram.com/mr.raja_babu17?igsh=MW95djVvMzBmazJheQ=="><i class="fab fa-instagram"></i></a>
+                        <a href="https://chat.whatsapp.com/B8W2gOZtHVsKuQmzBd7S96"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Courier Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="courier-services.html">Domestic Courier</a></li>
+                        <li><a href="courier-services.html">International Shipping</a></li>
+                        <li><a href="courier-services.html">Document Courier</a></li>
+                        <li><a href="courier-services.html">Parcel Shipping</a></li>
+                        <li><a href="courier-services.html">Speed Post</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../../index.html">Home</a></li>
+                        <li><a href="../index.html">All Services</a></li>
+                        <li><a href="ticket-booking.html">Ticket Booking</a></li>
+                        <li><a href="bill-payments.html">Bill Payments</a></li>
+                        <li><a href="../../index.html#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Hajipur, Vaishali Bihar 844118</p>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-phone"></i>
+                        <p>+91 8252435158<br>+91 9708455512</p>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-envelope"></i>
+                        <p>patelcomputer2022@zohomail.in</p>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-clock"></i>
+                        <p>Mon-Sat: 8:00 AM - 9:00 PM<br>Sun: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2022 Patel Computer Solution. All Rights Reserved. | Authorized Courier Services</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../script.js"></script>
+    <script src="../js/service-scripts.js"></script>
+    <script>
+        // Courier calculator
+        function calculateCourierCost() {
+            const from = document.getElementById('fromCity').value;
+            const to = document.getElementById('toCity').value;
+            const weight = parseFloat(document.getElementById('weight').value) || 0.5;
+            const service = document.getElementById('serviceType').value;
+            
+            let baseRate = 40;
+            
+            // Adjust for weight
+            if (weight > 0.5) baseRate += (weight - 0.5) * 40;
+            if (weight > 1) baseRate += (weight - 1) * 30;
+            
+            // Adjust for service type
+            if (service === 'express') baseRate *= 1.5;
+            if (service === 'speed') baseRate *= 2;
+            
+            // Adjust for distance (simplified)
+            if (to && to.toLowerCase() !== 'hajipur') {
+                baseRate *= 2;
+            }
+            
+            const min = Math.round(baseRate * 0.8);
+            const max = Math.round(baseRate * 1.2);
+            
+            document.getElementById('courierCost').textContent = `₹${min} - ₹${max}`;
+        }
+        
+        // Initialize calculator
+        document.addEventListener('DOMContentLoaded', function() {
+            calculateCourierCost();
+            
+            ['fromCity', 'toCity', 'weight', 'serviceType'].forEach(id => {
+                document.getElementById(id).addEventListener('change', calculateCourierCost);
+                document.getElementById(id).addEventListener('input', calculateCourierCost);
+            });
+        });
+        
+        function bookCourier() {
+            const to = document.getElementById('toCity').value;
+            const weight = document.getElementById('weight').value;
+            const cost = document.getElementById('courierCost').textContent;
+            
+            if (!to) {
+                alert('Please enter destination city');
+                return;
+            }
+            
+            alert(`Courier Booking:\n\nTo: ${to}\nWeight: ${weight} kg\nEstimated Cost: ${cost}\n\nProceed to booking form?`);
+            
+            document.getElementById('courierBookingForm').scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        function trackParcel() {
+            const trackingNo = document.querySelector('.track-form input').value;
+            if (trackingNo) {
+                alert(`Tracking Parcel: ${trackingNo}\n\nWe'll check the status and contact you within 15 minutes.\n\nFor immediate tracking, call: +91 8252435158`);
+                
+                // Clear input
+                document.querySelector('.track-form input').value = '';
+            } else {
+                alert('Please enter a tracking number');
+            }
+        }
+        
+        // Courier form submission
+        document.getElementById('courierBookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const senderName = this.querySelectorAll('input[type="text"]')[0].value;
+            const receiverName = this.querySelectorAll('input[type="text"]')[2].value;
+            const weight = this.querySelector('input[type="number"]').value;
+            
+            const consignmentId = 'CONS' + Date.now().toString().slice(-8);
+            
+            alert(`✅ Courier Booked Successfully!\n\nSender: ${senderName}\nReceiver: ${receiverName}\nWeight: ${weight} kg\nConsignment ID: ${consignmentId}\n\nOur executive will contact you for pickup details.\n\nPlease keep ID proof and parcel ready.`);
+            
+            this.reset();
+            
+            // Send WhatsApp confirmation
+            const message = `Courier Booking - ${consignmentId}\nSender: ${senderName}\nReceiver: ${receiverName}`;
+            window.open(`https://wa.me/919708455512?text=${encodeURIComponent(message)}`, '_blank');
+        });
+        
+        // Add styles for courier page
+        const courierStyles = document.createElement('style');
+        courierStyles.textContent = `
+            .partners-grid, .international-grid {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+                margin: 20px 0;
+            }
+            
+            .partner-card, .country-card {
+                background: #f1f5f9;
+                padding: 15px;
+                border-radius: 8px;
+                text-align: center;
+                border: 1px solid #e2e8f0;
+            }
+            
+            .partner-card h4, .country-card h4 {
+                color: var(--primary-color);
+                margin-bottom: 5px;
+            }
+            
+            .country-card .price {
+                font-weight: bold;
+                color: var(--success-color);
+                display: block;
+                margin: 8px 0;
+            }
+            
+            .track-parcel {
+                margin-top: 30px;
+                padding: 20px;
+                background: #e3f2fd;
+                border-radius: 10px;
+                border: 1px solid #bbdefb;
+            }
+            
+            .track-form {
+                display: flex;
+                gap: 10px;
+                margin: 15px 0;
+            }
+            
+            .track-form input {
+                flex: 1;
+                padding: 10px;
+                border: 1px solid #90caf9;
+                border-radius: 5px;
+            }
+            
+            .track-form button {
+                background: var(--primary-color);
+                color: white;
+                border: none;
+                padding: 10px 20px;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+        `;
+        document.head.appendChild(courierStyles);
+    </script>
+</body>
+</html>

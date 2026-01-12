@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Services - Patel Computer Solution</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="/services/service-style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <a href="../index.html" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 10px;">
+                    <i class="fas fa-laptop-code logo-icon"></i>
+                    <div class="logo-text">
+                        <h1>Patel Computer Solution</h1>
+                        <p>All Online Solutions in One Place</p>
+                    </div>
+                </a>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul id="navMenu">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="index.html" class="active">All Services</a></li>
+                    <li><a href="#csc">CSC Services</a></li>
+                    <li><a href="#printing">Printing</a></li>
+                    <li><a href="#online">Online Services</a></li>
+                    <li><a href="../index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <button class="dark-mode-toggle" id="darkModeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Services Hub Hero -->
+    <section class="services-hero">
+        <div class="container">
+            <h1>All Digital Services in One Place</h1>
+            <p>Browse our comprehensive range of services. Click on any service to view details, pricing, and book instantly.</p>
+            
+            <div class="search-box">
+                <input type="text" id="serviceSearch" placeholder="Search for services...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Categories -->
+    <section class="service-categories">
+        <div class="container">
+            <div class="category-tabs">
+                <button class="category-tab active" data-category="all">All Services</button>
+                <button class="category-tab" data-category="csc">CSC Services</button>
+                <button class="category-tab" data-category="printing">Printing Solutions</button>
+                <button class="category-tab" data-category="online">Online Services</button>
+                <button class="category-tab" data-category="booking">Ticket Booking</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Services Grid -->
+    <section class="all-services-grid">
+        <div class="container">
+            <!-- CSC Services -->
+            <div class="service-category" id="csc">
+                <h2 class="category-title">CSC & Government Services</h2>
+                <div class="services-grid">
+                    <!-- Aadhaar Services -->
+                    <div class="service-card" data-category="csc">
+                        <div class="service-icon">
+                            <i class="fas fa-id-card"></i>
+                        </div>
+                        <h3>Aadhaar Card Services</h3>
+                        <p>New enrollment, updates, corrections, PVC card printing</p>
+                        <div class="service-meta">
+                            <span class="price">₹50 - ₹300</span>
+                            <span class="time">⏱️ 30-60 min</span>
+                        </div>
+                        <a href="individual-pages/aadhaar-services.html" class="service-btn">View Details</a>
+                    </div>
+
+                    <!-- PAN Card -->
+                    <div class="service-card" data-category="csc">
+                        <div class="service-icon">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <h3>PAN Card Services</h3>
+                        <p>New application, correction, reprint, linking with Aadhaar</p>
+                        <div class="service-meta">
+                            <span class="price">₹100 - ₹500</span>
+                            <span class="time">⏱️ 2-5 days</span>
+                        </div>
+                        <a href="individual-pages/pan-card.html" class="service-btn">View Details</a>
+                    </div>
+
+                    <!-- Passport Services -->
+                    <div class="service-card" data-category="csc">
+                        <div class="service-icon">
+                            <i class="fas fa-passport"></i>
+                        </div>
+                        <h3>Passport Services</h3>
+                        <p>New passport, renewal, police verification, application help</p>
+                        <div class="service-meta">
+                            <span class="price">₹500 - ₹2000</span>
+                            <span class="time">⏱️ 1-2 hours</span>
+                        </div>
+                        <a href="individual-pages/passport-visa.html" class="service-btn">View Details</a>
+                    </div>
+
+                    <!-- Govt Forms -->
+                    <div class="service-card" data-category="csc">
+                        <div class="service-icon">
+                            <i class="fas fa-file-contract"></i>
+                        </div>
+                        <h3>Government Form Applications</h3>
+                        <p>All government forms filling and submission assistance</p>
+                        <div class="service-meta">
+                            <span class="price">₹100 - ₹1000</span>
+                            <span class="time">⏱️ 30-90 min</span>
+                        </div>
+                        <a href="individual-pages/govt-forms.html" class="service-btn">View Details</a>
+                    </div>
+
+                    <!-- Banking Services -->
+                    <div class="service-card" data-category="csc">
+                        <div class="service-icon">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <h3>Banking & Financial Services</h3>
+                        <p>Account opening, loans, insurance, money transfer, investments</p>
+                        <div class="service-meta">
+                            <span class="price">₹200 - ₹2000</span>
+                            <span class="time">⏱️ 1-3 hours</span>
+                        </div>
+                        <a href="individual-pages/banking-services.html" class="service-btn">View Details</a>
+                    </div>
+
+                    <!-- Voter ID -->
+                    <div class="service-card" data-category="csc">
+                        <div class="service-icon">
+                            <i class="fas fa-vote-yea"></i>
+                        </div>
+                        <h3>Voter ID Services</h3>
+                        <p>New registration, correction, transfer, EPIC card print</p>
+                        <div class="service-meta">
+                            <span class="price">₹50 - ₹200</span>
+                            <span class="time">⏱️ 20-40 min</span>
+                        </div>
+                        <a href="individual-pages/govt-forms.html#voter" class="service-btn">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Printing Services -->
+            <div class="service-category" id="printing">
+                <h2 class="category-title">Printing & Design Services</h2>
+                <div class="services-grid">
+                    <!-- Document Printing -->
+                    <div class="service-card" data-category="printing">
+                        <div class="service-icon">
+                            <i class="fas fa-print"></i>
+                        </div>
+                        <h3>Document Printing</h3>
+                        <p>Color/BW printing, thesis, projects, certificates, reports</p>
+                        <div class="service-meta">
+                            <span class="price">₹2 - ₹20/page</span>
+                            <span class="time">⏱️ 5-30 min</span>
+                        </div>
+                        <a href="individual-pages/document-printing.html" class="service-btn">View Details</a>
+                    </div>
+
+                    <!-- Photo Printing -->
+                    <div class="service-card" data-category="printing">
+                        <div class="service-icon">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <h3>Photo Printing</h3>
+                        <p>Passport photos, family photos, canvas prints, photo editing</p>
+                        <div class="service-meta">
+                            <span class="price">₹10 - ₹500</span>
+                            <span class="time">⏱️ 15-45 min</span>
+                        </div>
+                        <a href="individual-pages/photo-printing.html" class="service-btn">View Details</a>
+                    </div>
+
+                    <!-- T-Shirt Printing -->
+                    <div class="service-card" data-category="printing">
+                        <div class="service-icon">
+                            <i class="fas fa-tshirt"></i>
+                        </div>
+                        <h3>T-Shirt Printing</h3>
+                        <p>Custom t-shirt printing, bulk orders, design creation</p>
+                        <div class="service-meta">
+                            <span class="price">₹199 - ₹599</span>
+                            <span class="time">⏱️ 2-24 hours</span>
+                        </div>
+                        <a href="individual-pages/tshirt-printing.html" class="service-btn">View Details</a>
+                    </div>
+
+                    <!-- Mug Printing -->
+                    <div class="service-card" data-category="printing">
+                        <div class="service-icon">
+                            <i class="fas fa-mug-hot"></i>
+                        </div>
+                        <h3>Mug & Gift Printing</h3>
+                        <p>Personalized mugs, gifts, promotional items with photos</p>
+                        <div class="service-meta">
+                            <span class="price">₹149 - ₹499</span>
+                            <span class="time">⏱️ 3-6 hours</span>
+                        </div>
+                        <a href="individual-pages/mug-printing.html" class="service-btn">View Details</a>
+                    </div>
+
+                    <!-- Binding -->
+                    <div class="service-card" data-category="printing">
+                        <div class="service-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3>Binding & Lamination</h3>
+                        <p>Spiral binding, hard cover, thermal binding, lamination</p>
+                        <div class="service-meta">
+                            <span class="price">₹30 - ₹500</span>
+                            <span class="time">⏱️ 20-60 min</span>
+                        </div>
+                        <a href="individual-pages/binding-lamination.html" class="service-btn">View Details</a>
+                    </div>
+
+                    <!-- Xerox -->
+                    <div class="service-card" data-category="printing">
+                        <div class="service-icon">
+                            <i class="fas fa-copy"></i>
+                        </div>
+                        <h3>Xerox & Scanning</h3>
+                        <p>High-speed photocopy, document scanning, digital conversion</p>
+                        <div class="service-meta">
+                            <span class="price">₹1 - ₹10/page</span>
+                            <span class="time">⏱️ 5-15 min</span>
+                        </div>
+                        <a href="individual-pages/xerox-scanning.html" class="service-btn">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Online Services -->
+            <div class="service-category" id="online">
+                <h2 class="category-title">Online & Utility Services</h2>
+                <div class="services-grid">
+                    <!-- Bill Payments -->
+                    <div class="service-card" data-category="online">
+                        <div class="service-icon">
+                            <i class="fas fa-file-invoice-dollar"></i>
+                        </div>
+                        <h3>Bill Payments</h3>
+                        <p>Electricity, water, gas, mobile, DTH, broadband payments</p>
+                        <div class="service-meta">
+                            <span class="price">₹10 - ₹50 fee</span>
+                            <span class="time">⏱️ 5-10 min</span>
+                        </div>
+                        <a href="individual-pages/bill-payments.html" class="service-btn">View Details</a>
+                    </div>
+
+                    <!-- Ticket Booking -->
+                    <div class="service-card" data-category="booking">
+                        <div class="service-icon">
+                            <i class="fas fa-ticket-alt"></i>
+                        </div>
+                        <h3>Ticket Booking</h3>
+                        <p>Bus, train, flight, movie, event tickets with confirmation</p>
+                        <div class="service-meta">
+                            <span class="price">₹20 - ₹100 fee</span>
+                            <span class="time">⏱️ 10-20 min</span>
+                        </div>
+                        <a href="individual-pages/ticket-booking.html" class="service-btn">View Details</a>
+                    </div>
+
+                    <!-- Courier Services -->
+                    <div class="service-card" data-category="online">
+                        <div class="service-icon">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <h3>Courier Services</h3>
+                        <p>Domestic & international courier, parcel booking, tracking</p>
+                        <div class="service-meta">
+                            <span class="price">₹50 - ₹500</span>
+                            <span class="time">⏱️ 15-30 min</span>
+                        </div>
+                        <a href="individual-pages/courier-services.html" class="service-btn">View Details</a>
+                    </div>
+
+                    <!-- Educational Services -->
+                    <div class="service-card" data-category="online">
+                        <div class="service-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Educational Services</h3>
+                        <p>Admission forms, scholarship, certificates, exam results</p>
+                        <div class="service-meta">
+                            <span class="price">₹100 - ₹1000</span>
+                            <span class="time">⏱️ 30-90 min</span>
+                        </div>
+                        <a href="individual-pages/educational-services.html" class="service-btn">View Details</a>
+                    </div>
+
+                    <!-- Health Services -->
+                    <div class="service-card" data-category="online">
+                        <div class="service-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3>Health Services</h3>
+                        <p>Health card, appointments, medicine info, telemedicine</p>
+                        <div class="service-meta">
+                            <span class="price">₹50 - ₹500</span>
+                            <span class="time">⏱️ 20-40 min</span>
+                        </div>
+                        <a href="individual-pages/health-services.html" class="service-btn">View Details</a>
+                    </div>
+
+                    <!-- Legal Services -->
+                    <div class="service-card" data-category="online">
+                        <div class="service-icon">
+                            <i class="fas fa-file-signature"></i>
+                        </div>
+                        <h3>Legal & Notary Services</h3>
+                        <p>Affidavits, attestation, notary, legal document preparation</p>
+                        <div class="service-meta">
+                            <span class="price">₹100 - ₹1000</span>
+                            <span class="time">⏱️ 30-60 min</span>
+                        </div>
+                        <a href="individual-pages/legal-notary.html" class="service-btn">View Details</a>
+                    </div>
+
+                    <!-- Agricultural Services -->
+                    <div class="service-card" data-category="online">
+                        <div class="service-icon">
+                            <i class="fas fa-tractor"></i>
+                        </div>
+                        <h3>Agricultural Services</h3>
+                        <p>Farmer registration, subsidies, crop info, market prices</p>
+                        <div class="service-meta">
+                            <span class="price">₹100 - ₹500</span>
+                            <span class="time">⏱️ 30-60 min</span>
+                        </div>
+                        <a href="individual-pages/agricultural-services.html" class="service-btn">View Details</a>
+                    </div>
+
+                    <!-- Website Development -->
+                    <div class="service-card" data-category="online">
+                        <div class="service-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Website Development</h3>
+                        <p>Business websites, portfolio sites, e-commerce solutions</p>
+                        <div class="service-meta">
+                            <span class="price">₹2999 - ₹29999</span>
+                            <span class="time">⏱️ 3-15 days</span>
+                        </div>
+                        <a href="individual-pages/website-development.html" class="service-btn">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Booking Section -->
+    <section class="quick-booking">
+        <div class="container">
+            <h2>Need Help Choosing a Service?</h2>
+            <p>Contact us directly for personalized assistance</p>
+            <div class="contact-options">
+                <a href="https://wa.me/919708455512" class="whatsapp-btn">
+                    <i class="fab fa-whatsapp"></i> WhatsApp Now
+                </a>
+                <a href="tel:+918252435158" class="call-btn">
+                    <i class="fas fa-phone"></i> Call Now
+                </a>
+                <a href="../index.html#booking" class="booking-btn">
+                    <i class="fas fa-calendar-check"></i> Book Appointment
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-column">
+                    <h3>Patel Computer Online Solution</h3>
+                    <p>Your one-stop solution for all cyber cafe and CSC services.</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1AJYogaELo/"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://t.me/PatelComputer2022"><i class="fab fa-telegram"></i></a>
+                        <a href="https://www.instagram.com/mr.raja_babu17?igsh=MW95djVvMzBmazJheQ=="><i class="fab fa-instagram"></i></a>
+                        <a href="https://chat.whatsapp.com/B8W2gOZtHVsKuQmzBd7S96"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Service Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="#csc">CSC Services</a></li>
+                        <li><a href="#printing">Printing Services</a></li>
+                        <li><a href="#online">Online Services</a></li>
+                        <li><a href="individual-pages/ticket-booking.html">Ticket Booking</a></li>
+                        <li><a href="individual-pages/website-development.html">Web Development</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../index.html#booking">Book Service</a></li>
+                        <li><a href="../index.html#contact">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Hajipur, Vaishali Bihar 844118</p>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-phone"></i>
+                        <p>+91 8252435158<br>+91 9708455512</p>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-envelope"></i>
+                        <p>patelcomputer2022@zohomail.in</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2022 Patel Computer Solution. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+    <script src="js/service-scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patel Computer Solution - All-in-One Cyber Cafe & CSC Services</title>
+    <meta name="description" content="Patel Computer Solution - All-in-One Cyber Cafe & CSC Services. Printing, binding, online forms, ticket booking, and all digital solutions.">
+    <meta name="keywords" content="cyber cafe, csc services, printing, binding, online forms, ticket booking, digital solutions, aadhaar, passport, xerox, photo printing">
+    <meta name="author" content="Patel Computer Solution">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="./images/Patel Online sol..jpeg" style="width: 150px; height: 70px;" alt="logo" class="logo-icon">
+                <!-- <i class="fas fa-laptop-code logo-icon"></i> -->
+                <div class="logo-text">
+                    <h1>Patel Computer Solution</h1>
+                    <p>All Online Solutions in One Place</p>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">CSC Services</a></li>
+                    <li><a href="#printing">Printing Solutions</a></li>
+                    <li><a href="#features">Online Services</a></li>
+                    <li><a href="#calculator">Price Calculator</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#booking">Book Service</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Dark Mode Toggle -->
+            <button class="dark-mode-toggle" id="darkModeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="promo-banner">
+                <span class="promo-text">🎉 Special Offer: 10% off on your first service this week!</span>
+                <a href="#booking" class="promo-btn">Book Now</a>
+            </div>
+            
+            <h2>All Cyber Cafe & CSC Solutions in One Place</h2>
+            <p>From printing and binding to online form applications and ticket booking, Patel Computer Solution provides comprehensive digital services with speed, accuracy, and reliability. Your one-stop solution for all digital needs.</p>
+            <a href="#booking" class="cta-button">Book Service Now</a>
+        </div>
+    </section>
+
+    <!-- Service Status Dashboard -->
+    <section class="status-section">
+        <div class="container">
+            <h2 class="status-title">Live Service Status</h2>
+            <div class="status-grid">
+                <!-- <div class="status-item">
+                    <i class="fas fa-print"></i>
+                    <span>Printers: <span class="status-online">All Online</span></span>
+                </div> -->
+                <div class="status-item">
+                    <i class="fas fa-wifi"></i>
+                    <span>Internet: <span class="status-online">Stable</span></span>
+                </div>
+                <div class="status-item">
+                    <i class="fas fa-server"></i>
+                    <span>CSC Portal: <span class="status-online">Active</span></span>
+                </div>
+                <div class="status-item">
+                    <i class="fas fa-ticket-alt"></i>
+                    <span>Ticket Booking: <span class="status-online">Available</span></span>
+                </div>
+                <div class="status-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Security: <span class="status-online">Protected</span></span>
+                </div>
+                <div class="status-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Wait Time: <span class="status-online">Under 5-10 min</span></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CSC Services Section -->
+    <section class="services-section container" id="services">
+        <div class="section-title">
+            <h2>CSC Services</h2>
+        </div>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-file-contract service-icon"></i>
+                <h3>Government Form Applications</h3>
+                <p>Aadhaar, PAN, Passport, Voter ID, Ration Card, and all government scheme applications.</p>
+                <div class="service-time">⏱️ Time: 30-45 minutes</div>
+                <button><a style="text-decoration: none; color: inherit;" href="./services/individual-pages/govt-forms.html">view details</a></button>
+                <!-- <a href="./services/individual-pages/govt-forms.html" class="service-link">View Details</a> -->
+            </div>
+            
+            <div class="service-card">
+                <i class="fas fa-university service-icon"></i>
+                <h3>Banking & Financial Services</h3>
+                <p>Account opening, money transfer, insurance, pension, loan applications, and more.</p>
+                <div class="service-time">⏱️ Time: 20-40 minutes</div>
+                <button><a style="text-decoration: none; color: inherit;" href="./services/individual-pages/banking-services.html">view details</a></button>
+            </div>
+            
+            <div class="service-card">
+                <i class="fas fa-graduation-cap service-icon"></i>
+                <h3>Educational Services</h3>
+                <p>Admission forms, scholarship applications, exam results, certificate printing, and verification.</p>
+                <div class="service-time">⏱️ Time: 15-30 minutes</div>
+                <button><a style="text-decoration: none; color: inherit;" href="./services/individual-pages/educational-services.html">View Details</a></button>
+            </div>
+            
+            <div class="service-card">
+                <i class="fas fa-heartbeat service-icon"></i>
+                <h3>Health Services</h3>
+                <p>Health card applications, appointment booking, telemedicine, medicine information.</p>
+                <div class="service-time">⏱️ Time: 25-40 minutes</div>
+                <button><a style="text-decoration: none; color: inherit;" href="./services/individual-pages/health-services.html">View Details</a></button>
+            </div>
+            
+            <div class="service-card">
+                <i class="fas fa-tractor service-icon"></i>
+                <h3>Agricultural Services</h3>
+                <p>Farmer registration, subsidy applications, crop information, market prices, and more.</p>
+                <div class="service-time">⏱️ Time: 30-50 minutes</div>
+                <button><a style="text-decoration: none; color: inherit;" href="./services/individual-pages/agricultural-services.html">View Details</a></button>
+            </div>
+            
+            <div class="service-card">
+                <i class="fas fa-hand-holding-usd service-icon"></i>
+                <h3>Utility Bill Payments</h3>
+                <p>Electricity, water, gas, mobile, DTH, broadband, and all other utility bill payments.</p>
+                <div class="service-time">⏱️ Time: 5-10 minutes</div>
+                <button><a style="text-decoration:none; color: inherit;" href="./services/individual-pages/bill-payments.html">View Details</a></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Printing Solutions Section -->
+    <section class="printing-section" id="printing">
+        <div class="container">
+            <div class="section-title">
+                <h2>Printing Solutions</h2>
+            </div>
+            
+            <div class="printing-grid">
+                <div class="printing-card">
+                    <i class="fas fa-print printing-icon"></i>
+                    <h3>Document Printing</h3>
+                    <p>High-quality document printing in color and black & white. From single page to bulk printing.</p>
+                    <div class="service-time">⏱️ Time: 5-15 minutes</div>
+                    <button><a style="text-decoration: none; color: inherit;" href="./services/individual-pages/document-printing.html">View Details</a></button>
+                </div>
+                
+                <div class="printing-card">
+                    <i class="fas fa-camera printing-icon"></i>
+                    <h3>Photo Printing</h3>
+                    <p>Passport photos, family photos, and custom photo prints in various sizes and finishes.</p>
+                    <div class="service-time">⏱️ Time: 15-25 minutes</div>
+                    <button><a style="text-decoration: none; color: inherit;" href="./services/individual-pages/photo-printing.html">View Details</a></button>
+                </div>
+                
+                <div class="printing-card">
+                    <i class="fas fa-tshirt printing-icon"></i>
+                    <h3>T-Shirt Printing</h3>
+                    <p>Custom t-shirt printing with your designs, logos, or text. High-quality and durable prints.</p>
+                    <div class="service-time">⏱️ Time: 2-3 hours</div>
+                    <button><a style="text-decoration: none; color: inherit;" href="./services/individual-pages/tshirt-printing.html">View Details</a></button>
+                </div>
+                
+                <div class="printing-card">
+                    <i class="fas fa-mug-hot printing-icon"></i>
+                    <h3>Mug & Gift Printing</h3>
+                    <p>Personalized mugs, gifts, and promotional items with photos, logos, or custom designs.</p>
+                    <div class="service-time">⏱️ Time: 3-4 hours</div>
+                    <button><a style="text-decoration: none; color: inherit;" href="./services/individual-pages/mug-printing.html">View Details</a></button>
+                </div>
+                
+                <div class="printing-card">
+                    <i class="fas fa-book printing-icon"></i>
+                    <h3>Binding & Lamination</h3>
+                    <p>Professional binding services for projects, theses, and documents with lamination options.</p>
+                    <div class="service-time">⏱️ Time: 20-40 minutes</div>
+                    <button><a style="text-decoration: none; color: inherit;" href="./services/individual-pages/binding-lamination.html">View Details</a></button>
+                </div>
+                
+                <div class="printing-card">
+                    <i class="fas fa-copy printing-icon"></i>
+                    <h3>Xerox & Scanning</h3>
+                    <p>High-speed xerox services in color and B&W. Document scanning and digital conversion.</p>
+                    <div class="service-time">⏱️ Time: 5-10 minutes</div>
+                    <button><a style="text-decoration: none; color: inherit;" href="./services/individual-pages/xeroox-scanning.html">View Details</a></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Price Calculator Section -->
+    <section class="calculator-section" id="calculator">
+        <div class="container">
+            <div class="section-title">
+                <h2>Printing Price Calculator</h2>
+                <p>Calculate the cost of your printing job instantly</p>
+            </div>
+            
+            <div class="calculator-container">
+                <div class="calculator-form">
+                    <div class="form-group">
+                        <label for="pageCount">Number of Pages:</label>
+                        <input type="number" id="pageCount" min="1" max="1000" value="10">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="colorType">Print Type:</label>
+                        <select id="colorType">
+                            <option value="bw">Black & White</option>
+                            <option value="color">Color</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="sides">Printing Sides:</label>
+                        <select id="sides">
+                            <option value="single">Single Side</option>
+                            <option value="double">Double Side</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="paperType">Paper Type:</label>
+                        <select id="paperType">
+                            <option value="normal">Normal (A4)</option>
+                            <option value="photo">Photo Paper</option>
+                            <option value="glossy">Glossy Paper</option>
+                            <option value="card">Card Paper</option>
+                        </select>
+                    </div>
+                    
+                    <button class="cta-button" id="calculateBtn">Calculate Cost</button>
+                </div>
+                
+                <div class="calculator-result">
+                    <h3>Estimated Cost</h3>
+                    <div class="cost-display">
+                        <span id="printCost">₹50</span>
+                        <small>Including all taxes</small>
+                    </div>
+                    <div class="cost-breakdown">
+                        <div class="breakdown-item">
+                            <span>Pages:</span>
+                            <span id="pageCountDisplay">10</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Print Type:</span>
+                            <span id="printTypeDisplay">Black & White</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Paper Type:</span>
+                            <span id="paperTypeDisplay">Normal (A4)</span>
+                        </div>
+                        <div class="breakdown-item total">
+                            <span>Total:</span>
+                            <span id="totalCostDisplay">₹50</span>
+                        </div>
+                    </div>
+                    <button class="cta-button secondary" id="bookCalcBtn">Book This Service</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Online Services</h2>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-file-upload feature-icon"></i>
+                    <h3>Online Form Applications</h3>
+                    <p>Apply for government and private forms online with our assistance and guidance.</p>
+                    <div class="service-time">⏱️ Time: 30-60 minutes</div>
+                    <button><a style="text-decoration: none; color: inherit;" href="./services/individual-pages/govt-forms.html">View Details</a></button>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-ticket-alt feature-icon"></i>
+                    <h3>Ticket Booking</h3>
+                    <p>Bus, train, flight, and movie ticket booking services with instant confirmation.</p>
+                    <div class="service-time">⏱️ Time: 10-20 minutes</div>
+                <button><a style="text-decoration: none; color: inherit;" href="./services/individual-pages/ticket-booking.html">View Details</a></button>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-file-invoice-dollar feature-icon"></i>
+                    <h3>Bill Payments</h3>
+                    <p>Pay all your utility bills, taxes, fees, and other payments in one place.</p>
+                    <div class="service-time">⏱️ Time: 5-10 minutes</div>
+                <button><a style="text-decoration: none; color: inherit;" href="./services/individual-pages/bill-payments.html">View Details</a></button>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-passport feature-icon"></i>
+                    <h3>Passport & Visa Services</h3>
+                    <p>Complete assistance for passport and visa applications with document preparation.</p>
+                    <div class="service-time">⏱️ Time: 1-2 hours</div>
+                <button><a style="text-decoration: none; color: inherit;" href="./services/individual-pages/passport-visa.html">View Details</a></button>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-file-signature feature-icon"></i>
+                    <h3>Legal & Notary Services</h3>
+                    <p>Affidavits, attestation, notary services, and legal document preparation.</p>
+                    <div class="service-time">⏱️ Time: 20-40 minutes</div>
+                <button><a style="text-decoration: none; color: inherit;" href="./services/individual-pages/legal-notary.html">View Details</a></button>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-shipping-fast feature-icon"></i>
+                    <h3>Courier & Postal Services</h3>
+                    <p>Domestic and international courier services, parcel booking, and postal services.</p>
+                    <div class="service-time">⏱️ Time: 15-30 minutes</div>
+                <button><a style="text-decoration: none; color: inherit;" href="./services/individual-pages/courier-services.html">View Details</a></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="gallery">
+        <div class="container"> 
+            <div class="section-title">
+                <h2>Our Work Gallery</h2>
+                <p>See examples of our printing and design work</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="T-Shirt Printing">
+                    <div class="gallery-caption">T-Shirt Printing</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Mug Printing">
+                    <div class="gallery-caption">Mug Printing</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://www.cardnoter.com/wp-content/uploads/2024/04/binding-options.jpg" alt="Document Binding">
+                    <div class="gallery-caption">Document Binding</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1561037404-61cd46aa615b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Photo Printing">
+                    <div class="gallery-caption">Photo Printing</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Customers Say</h2>
+            </div>
+            
+            <div class="testimonials-slider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-content">
+                        <p>"Best computer center in town! Got my passport application done in 30 minutes with perfect guidance. Highly recommended!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Rajesh Kumar</h4>
+                        <span>Local Business Owner</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Excellent service for printing my thesis. The binding work was professional and completed before deadline. Thank you!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Mohit Kumar</h4>
+                        <span>Master's Student</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"One-stop solution for all digital needs. From bill payments to ticket booking, they handle everything efficiently."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Vikram Singh</h4>
+                        <span>Government Employee</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial-controls">
+                    <button class="testimonial-prev"><i class="fas fa-chevron-left"></i></button>
+                    <div class="testimonial-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button class="testimonial-next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking-section" id="booking">
+        <div class="container">
+            <div class="section-title">
+                <h2>Book Your Service</h2>
+                <p>Fill out the form below to book any service or request a quote</p>
+            </div>
+            
+            <div class="progress-tracker">
+                <div class="step completed">
+                    <span>1</span>
+                    <p>Select Service</p>
+                </div>
+                <div class="step active">
+                    <span>2</span>
+                    <p>Fill Details</p>
+                </div>
+                <div class="step">
+                    <span>3</span>
+                    <p>Upload Files</p>
+                </div>
+                <div class="step">
+                    <span>4</span>
+                    <p>Confirmation</p>
+                </div>
+            </div>
+            
+            <form class="booking-form" id="serviceBookingForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                
+                <div class="form-group">
+                    <label for="serviceType">Service Type *</label>
+                    <select id="serviceType" name="serviceType" required>
+                        <option value="">Select a Service</option>
+                        <option value="csc">CSC Services</option>
+                        <option value="printing">Printing Services</option>
+                        <option value="online">Online Services</option>
+                        <option value="ticket">Ticket Booking</option>
+                        <option value="other">Other Services</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="specificService">Specific Service Required *</label>
+                    <select id="specificService" name="specificService" required>
+                        <option value="">Select a Specific Service</option>
+                        <option value="aadhaar">Aadhaar Card Services</option>
+                        <option value="passport">Passport Application</option>
+                        <option value="photo">Photo Printing</option>
+                        <option value="tshirt">T-Shirt Printing</option>
+                        <option value="xerox">Xerox & Scanning</option>
+                        <option value="binding">Binding & Lamination</option>
+                        <option value="ticket">Ticket Booking</option>
+                        <option value="bill">Bill Payment</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="fileUpload">Upload File (Optional)</label>
+                    <input type="file" id="fileUpload" accept=".pdf,.doc,.docx,.jpg,.png,.jpeg">
+                    <small>Supported: PDF, DOC, JPG, PNG (Max 25MB)</small>
+                </div>
+                
+                <div class="form-group">
+                    <label for="details">Service Details / Requirements</label>
+                    <textarea id="details" name="details" rows="4" placeholder="Please provide details about your specific requirements..."></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="preferredTime">Preferred Time</label>
+                    <input type="datetime-local" id="preferredTime" name="preferredTime">
+                </div>
+                
+                <button type="submit" class="cta-button" style="width: 100%;">
+                    <i class="fas fa-paper-plane"></i> Submit Booking Request
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget" id="chatWidget">
+        <button class="chat-toggle" id="chatToggle">
+            <i class="fas fa-comments"></i>
+            <span class="chat-badge">3</span>
+        </button>
+        <div class="chat-box" id="chatBox">
+            <div class="chat-header">
+                <h4>Live Chat Support</h4>
+                <button class="chat-close" id="chatClose"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="chat-body" id="chatBody">
+                <div class="chat-message bot">
+                    <p>Hello! Welcome to Patel Computer Solution. How can I help you today?</p>
+                    <span class="chat-time">10:00 AM</span>
+                </div>
+                <div class="chat-message bot">
+                    <p>We're here to assist with printing, CSC services, form applications, and more!</p>
+                    <span class="chat-time">10:01 AM</span>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="chatInput" placeholder="Type your message...">
+                <button id="chatSend"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-column">
+                    <h3>Patel Computer Online Solution</h3>
+                    <p>Your one-stop solution for all cyber cafe and CSC services. We provide fast, reliable, and affordable digital services to meet all your needs.</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1AJYogaELo/"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://t.me/PatelComputer2022"><i class="fab fa-telegram"></i></a>
+                        <a href="https://www.instagram.com/mr.raja_babu17?igsh=MW95djVvMzBmazJheQ=="><i class="fab fa-instagram"></i></a>
+                        <a href="https://chat.whatsapp.com/B8W2gOZtHVsKuQmzBd7S96"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">CSC Services</a></li>
+                        <li><a href="#printing">Printing Solutions</a></li>
+                        <li><a href="#calculator">Price Calculator</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#booking">Book Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services">Government Form Applications</a></li>
+                        <li><a href="#printing">Printing & Xerox</a></li>
+                        <li><a href="#features">Ticket Booking</a></li>
+                        <li><a href="#printing">Photo & T-Shirt Printing</a></li>
+                        <li><a href="#features">Bill Payments</a></li>
+                        <li><a href="#features">Courier Services</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <div class="contact-info">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Hajipur, Vaishali Bihar 844118</p>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-phone"></i>
+                        <p>+91 8252435158<br>+91 9708455512</p>
+                    </div>
+
+                    <div class="contact-info">
+                        <i class="fas fa-whatsapp"></i>
+                        <p>+91 9708455512</p>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-envelope"></i>
+                        <p>patelcomputer2022@zohomail.in<br>rb170920@gmail.com</p>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-clock"></i>
+                        <p>Monday - Saturday: 8:00 AM - 9:00 PM<br>Sunday: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2022 Patel Computer Solution. All Rights Reserved. | Designed for All-in-One Cyber Cafe & CSC Services</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

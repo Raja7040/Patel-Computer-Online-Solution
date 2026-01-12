@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Printing Services - Patel Computer Solution</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="../service-style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <a href="../../index.html" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 10px;">
+                    <i class="fas fa-laptop-code logo-icon"></i>
+                    <div class="logo-text">
+                        <h1>Patel Computer Solution</h1>
+                        <p>All Online Solutions in One Place</p>
+                    </div>
+                </a>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul id="navMenu">
+                    <li><a href="../../index.html">Home</a></li>
+                    <li><a href="../index.html">All Services</a></li>
+                    <li><a href="../index.html#printing">Printing Services</a></li>
+                    <li><a href="../../index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <button class="dark-mode-toggle" id="darkModeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Service Header -->
+    <section class="service-page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../../index.html">Home</a> &gt;
+                <a href="../index.html">Services</a> &gt;
+                <a href="../index.html#printing">Printing Solutions</a> &gt;
+                <span>Document Printing</span>
+            </div>
+            <h1>Professional Document Printing</h1>
+            <p>High-quality printing for documents, projects, thesis, certificates, and reports</p>
+        </div>
+    </section>
+
+    <!-- Service Content -->
+    <section class="service-page-content">
+        <div class="container">
+            <div class="service-details-container">
+                <!-- Service Information -->
+                <div class="service-info">
+                    <h2><i class="fas fa-print"></i> Document Printing Services</h2>
+                    <p>We provide professional printing services for all types of documents with high-quality output, fast turnaround time, and competitive pricing. Whether you need a single page or bulk printing, we've got you covered.</p>
+                    
+                    <div class="features-list">
+                        <h3>Our Printing Capabilities:</h3>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Color & Black & White Printing</li>
+                            <li><i class="fas fa-check-circle"></i> Single & Double Sided Printing</li>
+                            <li><i class="fas fa-check-circle"></i> Thesis & Project Printing</li>
+                            <li><i class="fas fa-check-circle"></i> Certificate & Resume Printing</li>
+                            <li><i class="fas fa-check-circle"></i> Photo Quality Printing</li>
+                            <li><i class="fas fa-check-circle"></i> Bulk Printing (1000+ pages)</li>
+                            <li><i class="fas fa-check-circle"></i> Document Formatting & Editing</li>
+                            <li><i class="fas fa-check-circle"></i> PDF to Print Services</li>
+                            <li><i class="fas fa-check-circle"></i> USB/Email File Acceptance</li>
+                            <li><i class="fas fa-check-circle"></i> Urgent Printing Services</li>
+                        </ul>
+                    </div>
+
+                    <!-- Printing Calculator -->
+                    <div class="price-calculator">
+                        <h3>Instant Price Calculator</h3>
+                        <div class="calculator-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Number of Pages:</label>
+                                    <input type="number" id="pagesCount" min="1" max="1000" value="10">
+                                </div>
+                                <div class="form-group">
+                                    <label>Print Type:</label>
+                                    <select id="printType">
+                                        <option value="bw">Black & White</option>
+                                        <option value="color">Color</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Paper Size:</label>
+                                    <select id="paperSize">
+                                        <option value="a4">A4</option>
+                                        <option value="a3">A3</option>
+                                        <option value="legal">Legal</option>
+                                        <option value="letter">Letter</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Printing Sides:</label>
+                                    <select id="printingSides">
+                                        <option value="single">Single Side</option>
+                                        <option value="double">Double Side</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Paper Type:</label>
+                                <select id="paperType">
+                                    <option value="normal">Normal Paper (70 GSM)</option>
+                                    <option value="premium">Premium Paper (90 GSM)</option>
+                                    <option value="photo">Photo Paper</option>
+                                    <option value="glossy">Glossy Paper</option>
+                                </select>
+                            </div>
+                            
+                            <div class="calculation-result">
+                                <h4>Estimated Cost: <span id="calculatedPrice">₹20</span></h4>
+                                <button class="cta-button" onclick="bookPrinting()">
+                                    <i class="fas fa-shopping-cart"></i> Book This Printing
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Price Table -->
+                    <div class="price-table-container">
+                        <h3>Standard Printing Rates</h3>
+                        <table class="price-table">
+                            <thead>
+                                <tr>
+                                    <th>Service</th>
+                                    <th>Black & White</th>
+                                    <th>Color</th>
+                                    <th>Minimum Charge</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Single Side (A4)</td>
+                                    <td>₹2 per page</td>
+                                    <td>₹10 per page</td>
+                                    <td>₹10</td>
+                                </tr>
+                                <tr>
+                                    <td>Double Side (A4)</td>
+                                    <td>₹3 per page</td>
+                                    <td>₹15 per page</td>
+                                    <td>₹15</td>
+                                </tr>
+                                <tr>
+                                    <td>Single Side (A3)</td>
+                                    <td>₹5 per page</td>
+                                    <td>₹25 per page</td>
+                                    <td>₹25</td>
+                                </tr>
+                                <tr>
+                                    <td>Photo Quality</td>
+                                    <td>₹15 per page</td>
+                                    <td>₹30 per page</td>
+                                    <td>₹30</td>
+                                </tr>
+                                <tr>
+                                    <td>Bulk Printing (100+ pages)</td>
+                                    <td>₹1.5 per page</td>
+                                    <td>₹8 per page</td>
+                                    <td>₹100</td>
+                                </tr>
+                                <tr>
+                                    <td>Certificate Printing</td>
+                                    <td>₹20 per page</td>
+                                    <td>₹50 per page</td>
+                                    <td>₹20</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Paper Types -->
+                    <div class="paper-types">
+                        <h3>Available Paper Types</h3>
+                        <div class="paper-grid">
+                            <div class="paper-card">
+                                <h4>Normal Paper</h4>
+                                <p>70 GSM - Standard quality for everyday printing</p>
+                                <span class="paper-price">Included</span>
+                            </div>
+                            <div class="paper-card">
+                                <h4>Premium Paper</h4>
+                                <p>90 GSM - Thicker paper for important documents</p>
+                                <span class="paper-price">+₹0.5/page</span>
+                            </div>
+                            <div class="paper-card">
+                                <h4>Photo Paper</h4>
+                                <p>Glossy finish for photo quality printing</p>
+                                <span class="paper-price">+₹5/page</span>
+                            </div>
+                            <div class="paper-card">
+                                <h4>Recycled Paper</h4>
+                                <p>Eco-friendly option for draft prints</p>
+                                <span class="paper-price">-₹0.5/page</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ -->
+                    <div class="service-faq">
+                        <h3>Printing FAQ</h3>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                What file formats do you accept?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>We accept PDF, DOC, DOCX, JPG, PNG, and PPT files. For best results, please convert your files to PDF before submission.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                Can I send files via email or WhatsApp?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Yes! You can send files to patelcomputer2022@zohomail.in or WhatsApp +91 9708455512. We'll confirm receipt and provide printing options.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                How long does printing take?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Standard printing: 5-15 minutes. Bulk orders (100+ pages): 30-60 minutes. Urgent service available for emergency needs.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Upload Instructions -->
+                    <div class="upload-instructions">
+                        <h3>How to Send Your Files</h3>
+                        <div class="upload-methods">
+                            <div class="method">
+                                <i class="fas fa-envelope"></i>
+                                <h4>Email</h4>
+                                <p>Send to: patelcomputer2022@zohomail.in</p>
+                            </div>
+                            <div class="method">
+                                <i class="fab fa-whatsapp"></i>
+                                <h4>WhatsApp</h4>
+                                <p>Send to: +91 9708455512</p>
+                            </div>
+                            <div class="method">
+                                <i class="fas fa-usb"></i>
+                                <h4>USB Drive</h4>
+                                <p>Visit our center with your files</p>
+                            </div>
+                            <div class="method">
+                                <i class="fas fa-cloud-upload-alt"></i>
+                                <h4>Online Upload</h4>
+                                <p>Use our online upload portal</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Booking Widget -->
+                <div class="service-sidebar">
+                    <div class="booking-widget">
+                        <h3>Quick Printing Order</h3>
+                        <div class="price-card">
+                            <p>Printing starts at</p>
+                            <div class="amount">₹2/page</div>
+                            <p class="note">*Black & White, Single Side</p>
+                        </div>
+                        
+                        <form class="booking-form" id="printingBookingForm">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="tel" placeholder="Phone Number" required>
+                            
+                            <select required>
+                                <option value="">Print Type</option>
+                                <option value="bw">Black & White</option>
+                                <option value="color">Color Printing</option>
+                                <option value="photo">Photo Quality</option>
+                            </select>
+                            
+                            <input type="number" placeholder="Number of Pages" min="1" required>
+                            
+                            <select>
+                                <option value="">Paper Type</option>
+                                <option value="normal">Normal Paper</option>
+                                <option value="premium">Premium Paper</option>
+                                <option value="photo">Photo Paper</option>
+                            </select>
+                            
+                            <textarea placeholder="Printing Instructions" rows="3"></textarea>
+                            
+                            <div class="file-upload">
+                                <label for="fileUpload">
+                                    <i class="fas fa-upload"></i> Upload File
+                                </label>
+                                <input type="file" id="fileUpload" accept=".pdf,.doc,.docx,.jpg,.png">
+                            </div>
+                            
+                            <button type="submit">
+                                <i class="fas fa-print"></i> Get Quote & Print
+                            </button>
+                        </form>
+                        
+                        <div class="contact-options">
+                            <a href="https://wa.me/919708455512?text=Hi!%20I%20need%20printing%20services" class="whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> Send File on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="service-faq">
+                        <h3>Printing Tips</h3>
+                        <p><i class="fas fa-lightbulb"></i> <strong>Save Money:</strong> Use double-sided for long documents</p>
+                        <p><i class="fas fa-lightbulb"></i> <strong>Best Quality:</strong> Send PDF files for accurate printing</p>
+                        <p><i class="fas fa-lightbulb"></i> <strong>Fast Service:</strong> Call before coming for urgent work</p>
+                        <p><i class="fas fa-lightbulb"></i> <strong>Bulk Discount:</strong> 10% off on 500+ pages</p>
+                    </div>
+                    
+                    <!-- Gallery -->
+                    <div class="service-gallery">
+                        <h3>Our Printing Work</h3>
+                        <div class="gallery-grid">
+                            <div class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Document Printing">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1551524165-6b6e5a6166f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Thesis Binding">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-column">
+                    <h3>Patel Computer Online Solution</h3>
+                    <p>Professional printing services with quality and speed guaranteed.</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1AJYogaELo/"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://t.me/PatelComputer2022"><i class="fab fa-telegram"></i></a>
+                        <a href="https://www.instagram.com/mr.raja_babu17?igsh=MW95djVvMzBmazJheQ=="><i class="fab fa-instagram"></i></a>
+                        <a href="https://chat.whatsapp.com/B8W2gOZtHVsKuQmzBd7S96"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Printing Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="document-printing.html">Document Printing</a></li>
+                        <li><a href="photo-printing.html">Photo Printing</a></li>
+                        <li><a href="binding-lamination.html">Binding Services</a></li>
+                        <li><a href="xerox-scanning.html">Xerox & Scanning</a></li>
+                        <li><a href="tshirt-printing.html">T-Shirt Printing</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../../index.html">Home</a></li>
+                        <li><a href="../index.html">All Services</a></li>
+                        <li><a href="../../index.html#booking">Book Service</a></li>
+                        <li><a href="../../index.html#contact">Contact Us</a></li>
+                        <li><a href="#">Price List</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Hajipur, Vaishali Bihar 844118</p>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-phone"></i>
+                        <p>+91 8252435158<br>+91 9708455512</p>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-envelope"></i>
+                        <p>patelcomputer2022@zohomail.in</p>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-clock"></i>
+                        <p>Mon-Sat: 8:00 AM - 9:00 PM<br>Sun: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2022 Patel Computer Solution. All Rights Reserved. | Professional Printing Services</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../script.js"></script>
+    <script src="../js/service-scripts.js"></script>
+    <script>
+        // Printing Calculator
+        function calculatePrintingPrice() {
+            const pages = parseInt(document.getElementById('pagesCount').value) || 1;
+            const printType = document.getElementById('printType').value;
+            const paperSize = document.getElementById('paperSize').value;
+            const sides = document.getElementById('printingSides').value;
+            const paperType = document.getElementById('paperType').value;
+            
+            // Base prices
+            let pricePerPage = 0;
+            
+            if (printType === 'bw') {
+                pricePerPage = 2; // ₹2 per page for B&W
+            } else {
+                pricePerPage = 10; // ₹10 per page for Color
+            }
+            
+            // Adjust for paper size
+            if (paperSize === 'a3') pricePerPage *= 2.5;
+            if (paperSize === 'legal') pricePerPage *= 1.2;
+            
+            // Adjust for double side
+            if (sides === 'double') pricePerPage *= 1.5;
+            
+            // Adjust for paper type
+            if (paperType === 'premium') pricePerPage += 0.5;
+            if (paperType === 'photo') pricePerPage += 5;
+            if (paperType === 'glossy') pricePerPage += 3;
+            
+            const total = Math.max(pages * pricePerPage, 10); // Minimum ₹10
+            
+            document.getElementById('calculatedPrice').textContent = `₹${Math.round(total)}`;
+        }
+        
+        // Initialize calculator
+        document.addEventListener('DOMContentLoaded', function() {
+            calculatePrintingPrice();
+            
+            // Add event listeners to calculator inputs
+            const calculatorInputs = [
+                'pagesCount', 'printType', 'paperSize', 'printingSides', 'paperType'
+            ];
+            
+            calculatorInputs.forEach(id => {
+                document.getElementById(id).addEventListener('change', calculatePrintingPrice);
+                document.getElementById(id).addEventListener('input', calculatePrintingPrice);
+            });
+        });
+        
+        function bookPrinting() {
+            const pages = document.getElementById('pagesCount').value;
+            const printType = document.getElementById('printType').value;
+            const price = document.getElementById('calculatedPrice').textContent;
+            
+            alert(`Printing Order:\n\nPages: ${pages}\nType: ${printType}\nEstimated Cost: ${price}\n\nProceed to booking form?`);
+            
+            // Scroll to booking form
+            document.querySelector('.booking-form').scrollIntoView({ behavior: 'smooth' });
+            
+            // Pre-fill booking form
+            const bookingForm = document.getElementById('printingBookingForm');
+            bookingForm.querySelector('input[type="number"]').value = pages;
+            bookingForm.querySelector('select').value = printType;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Booking Services - Patel Computer Solution</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="..//service-style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <a href="../../index.html" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 10px;">
+                    <i class="fas fa-laptop-code logo-icon"></i>
+                    <div class="logo-text">
+                        <h1>Patel Computer Solution</h1>
+                        <p>All Online Solutions in One Place</p>
+                    </div>
+                </a>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul id="navMenu">
+                    <li><a href="../../index.html">Home</a></li>
+                    <li><a href="../index.html">All Services</a></li>
+                    <li><a href="../index.html#online">Online Services</a></li>
+                    <li><a href="../../index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <button class="dark-mode-toggle" id="darkModeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Service Header -->
+    <section class="service-page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../../index.html">Home</a> &gt;
+                <a href="../index.html">Services</a> &gt;
+                <a href="../index.html#online">Online Services</a> &gt;
+                <span>Ticket Booking</span>
+            </div>
+            <h1>Ticket Booking Services</h1>
+            <p>Book bus, train, flight, and movie tickets with instant confirmation</p>
+        </div>
+    </section>
+
+    <!-- Service Content -->
+    <section class="service-page-content">
+        <div class="container">
+            <div class="service-details-container">
+                <!-- Service Information -->
+                <div class="service-info">
+                    <h2><i class="fas fa-ticket-alt"></i> Ticket Booking Services</h2>
+                    <p>We provide convenient ticket booking services for all your travel and entertainment needs. Visit our center or book online/phone for hassle-free ticket booking with expert assistance.</p>
+                    
+                    <div class="features-list">
+                        <h3>Our Ticket Booking Services:</h3>
+                        <ul>
+                            <li><i class="fas fa-bus"></i> <strong>Bus Tickets:</strong> All state and private buses</li>
+                            <li><i class="fas fa-train"></i> <strong>Train Tickets:</strong> IRCTC, Tatkal, premium trains</li>
+                            <li><i class="fas fa-plane"></i> <strong>Flight Tickets:</strong> Domestic & international flights</li>
+                            <li><i class="fas fa-film"></i> <strong>Movie Tickets:</strong> All theaters, online booking</li>
+                            <li><i class="fas fa-calendar-alt"></i> <strong>Event Tickets:</strong> Concerts, sports, shows</li>
+                            <li><i class="fas fa-hotel"></i> <strong>Hotel Booking:</strong> Hotels, resorts, guest houses</li>
+                            <li><i class="fas fa-car"></i> <strong>Cab Booking:</strong> Local and outstation cabs</li>
+                            <li><i class="fas fa-ship"></i> <strong>Tour Packages:</strong> Complete holiday packages</li>
+                            <li><i class="fas fa-passport"></i> <strong>Visa Assistance:</strong> For international travel</li>
+                            <li><i class="fas fa-shield-alt"></i> <strong>Travel Insurance:</strong> Domestic & international</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service Charges -->
+                    <div class="price-table-container">
+                        <h3>Service Charges</h3>
+                        <table class="price-table">
+                            <thead>
+                                <tr>
+                                    <th>Ticket Type</th>
+                                    <th>Service Fee</th>
+                                    <th>Booking Time</th>
+                                    <th>Instant Confirmation</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Bus Tickets</td>
+                                    <td>₹20 per ticket</td>
+                                    <td>5-10 minutes</td>
+                                    <td>Yes</td>
+                                </tr>
+                                <tr>
+                                    <td>Train Tickets (General)</td>
+                                    <td>₹30 per ticket</td>
+                                    <td>10-15 minutes</td>
+                                    <td>Yes</td>
+                                </tr>
+                                <tr>
+                                    <td>Train Tickets (Tatkal)</td>
+                                    <td>₹50 per ticket</td>
+                                    <td>15-30 minutes</td>
+                                    <td>Yes</td>
+                                </tr>
+                                <tr>
+                                    <td>Flight Tickets (Domestic)</td>
+                                    <td>₹100 per ticket</td>
+                                    <td>15-30 minutes</td>
+                                    <td>Yes</td>
+                                </tr>
+                                <tr>
+                                    <td>Flight Tickets (International)</td>
+                                    <td>₹200 per ticket</td>
+                                    <td>30-60 minutes</td>
+                                    <td>Yes</td>
+                                </tr>
+                                <tr>
+                                    <td>Movie Tickets</td>
+                                    <td>₹10 per ticket</td>
+                                    <td>5-10 minutes</td>
+                                    <td>Yes</td>
+                                </tr>
+                                <tr>
+                                    <td>Event Tickets</td>
+                                    <td>₹20 per ticket</td>
+                                    <td>10-20 minutes</td>
+                                    <td>Yes</td>
+                                </tr>
+                                <tr>
+                                    <td>Hotel Booking</td>
+                                    <td>₹50 per booking</td>
+                                    <td>15-30 minutes</td>
+                                    <td>Yes</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p class="note"><small>*Service fee is in addition to ticket price. No hidden charges.</small></p>
+                    </div>
+
+                    <!-- Bus Services -->
+                    <div class="bus-services">
+                        <h3>Bus Ticket Booking</h3>
+                        <div class="bus-grid">
+                            <div class="bus-card">
+                                <h4>State Roadways</h4>
+                                <p>BSRTC, UPSRTC, MSRTC, etc.</p>
+                            </div>
+                            <div class="bus-card">
+                                <h4>Private Operators</h4>
+                                <p>VRL, SRS, Orange, etc.</p>
+                            </div>
+                            <div class="bus-card">
+                                <h4>Volvo/AC Buses</h4>
+                                <p>Luxury bus services</p>
+                            </div>
+                            <div class="bus-card">
+                                <h4>Sleeper Coaches</h4>
+                                <p>Overnight journey buses</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Train Services -->
+                    <div class="train-services">
+                        <h3>Train Ticket Booking</h3>
+                        <div class="train-grid">
+                            <div class="train-card">
+                                <h4>General Quota</h4>
+                                <p>Regular ticket booking</p>
+                            </div>
+                            <div class="train-card">
+                                <h4>Tatkal Quota</h4>
+                                <p>Last minute booking</p>
+                            </div>
+                            <div class="train-card">
+                                <h4>Premium Trains</h4>
+                                <p>Rajdhani, Shatabdi, Duronto</p>
+                            </div>
+                            <div class="train-card">
+                                <h4>Tourist Trains</h4>
+                                <p>Special tourist packages</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Process Steps -->
+                    <div class="process-steps">
+                        <h3>How to Book Tickets</h3>
+                        <div class="step">
+                            <h4>Step 1: Provide Details</h4>
+                            <p>Give us travel details: From/To, date, passengers, preferred class/timing.</p>
+                        </div>
+                        <div class="step">
+                            <h4>Step 2: Check Availability</h4>
+                            <p>We check real-time availability and show you options.</p>
+                        </div>
+                        <div class="step">
+                            <h4>Step 3: Select & Confirm</h4>
+                            <p>Choose your preferred option and confirm booking.</p>
+                        </div>
+                        <div class="step">
+                            <h4>Step 4: Make Payment</h4>
+                            <p>Pay ticket amount + service fee via cash/UPI/card.</p>
+                        </div>
+                        <div class="step">
+                            <h4>Step 5: Receive Tickets</h4>
+                            <p>Get tickets instantly via SMS/WhatsApp/email.</p>
+                        </div>
+                    </div>
+
+                    <!-- Documents Required -->
+                    <div class="requirements-box">
+                        <h4><i class="fas fa-clipboard-list"></i> Documents Required:</h4>
+                        <ul>
+                            <li><strong>ID Proof:</strong> Aadhaar, PAN, Voter ID, Passport</li>
+                            <li><strong>Passenger Details:</strong> Full name, age, gender</li>
+                            <li><strong>Contact Information:</strong> Mobile number, email</li>
+                            <li><strong>For Flights:</strong> Passport details for international flights</li>
+                            <li><strong>For Hotels:</strong> ID proof of all guests</li>
+                        </ul>
+                    </div>
+
+                    <!-- FAQ -->
+                    <div class="service-faq">
+                        <h3>Ticket Booking FAQ</h3>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                Can I book tickets over phone/WhatsApp?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Yes! Call +91 8252435158 or WhatsApp +91 9708455512 with your travel details. We'll book and send e-ticket.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                What if I need to cancel my ticket?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>We assist with cancellations and refunds as per operator policies. Service fee is non-refundable.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                Do you provide home delivery of tickets?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Yes, for physical tickets we can deliver within Hajipur area for additional ₹20 delivery charge.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Booking Widget -->
+                <div class="service-sidebar">
+                    <div class="booking-widget">
+                        <h3>Book Tickets Now</h3>
+                        <div class="price-card">
+                            <p>Service fee from</p>
+                            <div class="amount">₹20</div>
+                            <p class="note">*Per ticket</p>
+                        </div>
+                        
+                        <form class="booking-form" id="ticketBookingForm">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="tel" placeholder="Phone Number" required>
+                            
+                            <select required id="ticketType">
+                                <option value="">Ticket Type</option>
+                                <option value="bus">Bus Ticket</option>
+                                <option value="train">Train Ticket</option>
+                                <option value="flight">Flight Ticket</option>
+                                <option value="movie">Movie Ticket</option>
+                                <option value="event">Event Ticket</option>
+                                <option value="hotel">Hotel Booking</option>
+                            </select>
+                            
+                            <input type="text" placeholder="From (City/Station)" required>
+                            <input type="text" placeholder="To (City/Station)" required>
+                            <input type="date" placeholder="Travel Date" required>
+                            <input type="number" placeholder="Number of Passengers" min="1" required>
+                            
+                            <textarea placeholder="Additional Requirements" rows="3"></textarea>
+                            
+                            <button type="submit">
+                                <i class="fas fa-search"></i> Check Availability & Book
+                            </button>
+                        </form>
+                        
+                        <div class="contact-options">
+                            <a href="https://wa.me/919708455512?text=Hi!%20I%20want%20to%20book%20tickets" class="whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> Book via WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="service-faq">
+                        <h3>Why Book Through Us?</h3>
+                        <p><i class="fas fa-check"></i> <strong>Expert Assistance:</strong> Get best options</p>
+                        <p><i class="fas fa-check"></i> <strong>Time Saving:</strong> No website/app hassles</p>
+                        <p><i class="fas fa-check"></i> <strong>Support:</strong> Help with cancellations/changes</p>
+                        <p><i class="fas fa-check"></i> <strong>Reliable:</strong> 100% confirmed bookings</p>
+                    </div>
+                    
+                    <!-- Emergency Booking -->
+                    <div class="emergency-booking">
+                        <h3>Emergency Booking</h3>
+                        <p>Need tickets urgently? Call now:</p>
+                        <a href="tel:+918252435158" class="emergency-btn">
+                            <i class="fas fa-phone"></i> +91 8252435158
+                        </a>
+                        <p class="small">24/7 support for emergency travel needs</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Links -->
+    <section class="quick-links">
+        <div class="container">
+            <h2>Quick Booking Links</h2>
+            <div class="links-grid">
+                <a href="https://www.irctc.co.in" class="link-card" target="_blank">
+                    <i class="fas fa-train"></i>
+                    <span>IRCTC Train Booking</span>
+                </a>
+                <a href="https://www.redbus.in" class="link-card" target="_blank">
+                    <i class="fas fa-bus"></i>
+                    <span>RedBus Booking</span>
+                </a>
+                <a href="https://www.makemytrip.com" class="link-card" target="_blank">
+                    <i class="fas fa-plane"></i>
+                    <span>Flight Booking</span>
+                </a>
+                <a href="https://in.bookmyshow.com" class="link-card" target="_blank">
+                    <i class="fas fa-film"></i>
+                    <span>Movie Tickets</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-column">
+                    <h3>Patel Computer Online Solution</h3>
+                    <p>Your trusted partner for all ticket booking needs with expert assistance.</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1AJYogaELo/"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://t.me/PatelComputer2022"><i class="fab fa-telegram"></i></a>
+                        <a href="https://www.instagram.com/mr.raja_babu17?igsh=MW95djVvMzBmazJheQ=="><i class="fab fa-instagram"></i></a>
+                        <a href="https://chat.whatsapp.com/B8W2gOZtHVsKuQmzBd7S96"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Ticket Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="ticket-booking.html">Bus Tickets</a></li>
+                        <li><a href="ticket-booking.html">Train Tickets</a></li>
+                        <li><a href="ticket-booking.html">Flight Tickets</a></li>
+                        <li><a href="ticket-booking.html">Movie Tickets</a></li>
+                        <li><a href="ticket-booking.html">Hotel Booking</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../../index.html">Home</a></li>
+                        <li><a href="../index.html">All Services</a></li>
+                        <li><a href="bill-payments.html">Bill Payments</a></li>
+                        <li><a href="courier-services.html">Courier Services</a></li>
+                        <li><a href="../../index.html#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Hajipur, Vaishali Bihar 844118</p>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-phone"></i>
+                        <p>+91 8252435158<br>+91 9708455512</p>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-envelope"></i>
+                        <p>patelcomputer2022@zohomail.in</p>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-clock"></i>
+                        <p>Mon-Sat: 8:00 AM - 9:00 PM<br>Sun: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2022 Patel Computer Solution. All Rights Reserved. | Authorized Ticket Booking Services</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../script.js"></script>
+    <script src="../js/service-scripts.js"></script>
+    <script>
+        // Ticket booking form
+        document.getElementById('ticketBookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = this.querySelector('input[type="text"]').value;
+            const ticketType = document.getElementById('ticketType').value;
+            const from = this.querySelectorAll('input[type="text"]')[1].value;
+            const to = this.querySelectorAll('input[type="text"]')[2].value;
+            const date = this.querySelector('input[type="date"]').value;
+            const passengers = this.querySelector('input[type="number"]').value;
+            
+            const types = {
+                'bus': 'Bus Ticket',
+                'train': 'Train Ticket',
+                'flight': 'Flight Ticket',
+                'movie': 'Movie Ticket',
+                'event': 'Event Ticket',
+                'hotel': 'Hotel Booking'
+            };
+            
+            const typeName = types[ticketType] || 'Ticket';
+            const bookingId = 'TICKET' + Date.now().toString().slice(-6);
+            
+            alert(`✅ Ticket Booking Request Received!\n\nName: ${name}\nService: ${typeName}\nRoute: ${from} to ${to}\nDate: ${date}\nPassengers: ${passengers}\nBooking ID: ${bookingId}\n\nWe'll check availability and contact you within 15 minutes with options.`);
+            
+            this.reset();
+            
+            // Send WhatsApp confirmation
+            const message = `Ticket Booking Request - ${bookingId}\nName: ${name}\nType: ${typeName}\nRoute: ${from} to ${to}\nDate: ${date}`;
+            window.open(`https://wa.me/919708455512?text=${encodeURIComponent(message)}`, '_blank');
+        });
+        
+        // Add styles for quick links
+        const quickLinksStyle = document.createElement('style');
+        quickLinksStyle.textContent = `
+            .quick-links {
+                padding: 40px 0;
+                background: #f8fafc;
+            }
+            
+            .quick-links h2 {
+                text-align: center;
+                margin-bottom: 30px;
+                color: var(--dark-color);
+            }
+            
+            .links-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                gap: 20px;
+            }
+            
+            .link-card {
+                background: white;
+                padding: 25px;
+                border-radius: 10px;
+                text-decoration: none;
+                color: var(--dark-color);
+                text-align: center;
+                box-shadow: var(--shadow);
+                transition: var(--transition);
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+            
+            .link-card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+                color: var(--primary-color);
+            }
+            
+            .link-card i {
+                font-size: 2.5rem;
+                color: var(--primary-color);
+            }
+            
+            .link-card span {
+                font-weight: 600;
+                font-size: 1.1rem;
+            }
+            
+            .emergency-booking {
+                text-align: center;
+                margin-top: 30px;
+                padding: 20px;
+                background: #fff3cd;
+                border-radius: 10px;
+                border: 1px solid #ffeaa7;
+            }
+            
+            .emergency-btn {
+                display: inline-block;
+                background: #dc3545;
+                color: white;
+                padding: 12px 25px;
+                border-radius: 5px;
+                text-decoration: none;
+                font-weight: bold;
+                font-size: 1.2rem;
+                margin: 15px 0;
+                transition: var(--transition);
+            }
+            
+            .emergency-btn:hover {
+                background: #c82333;
+                transform: scale(1.05);
+            }
+            
+            .bus-grid, .train-grid {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+                margin: 20px 0;
+            }
+            
+            .bus-card, .train-card {
+                background: #f1f5f9;
+                padding: 15px;
+                border-radius: 8px;
+                text-align: center;
+                border: 1px solid #e2e8f0;
+            }
+            
+            .bus-card h4, .train-card h4 {
+                color: var(--primary-color);
+                margin-bottom: 5px;
+            }
+        `;
+        document.head.appendChild(quickLinksStyle);
+    </script>
+</body>
+</html>
